@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gageesha Sanuri — Computer Science Undergraduate & Full-Stack Developer.">
+    <title>Gageesha Ahangamage — Computer Science Undergraduate & Developer</title>
+
+    <link rel="icon" type="image/jpeg" href="Pic/logo.jpg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">
+                <span class="preloader-sign"
+                    style="font-family: 'Great Vibes', cursive; font-size: 2.8rem; color: white; text-shadow: 0 0 15px rgba(99,102,241,0.5); letter-spacing: 1px;">Gageesha
+                    Ahangamage</span>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Home"
+                style="color: white; font-family: 'Great Vibes', cursive; font-size: 1.5rem; font-weight: 400; text-transform: none; letter-spacing: 1px;">
+                Gageesha Ahangamage
+            </a>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+                <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+                <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="Pic/Gageesha_Sanuri_CV.pdf" download="Gageesha_Sanuri_CV.pdf" class="nav-cta" id="nav-download-cv">
+                    <i class="fas fa-download"></i>
+                    <span>Download CV</span>
+                </a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-gradient-orb orb-1"></div>
+            <div class="hero-gradient-orb orb-2"></div>
+            <div class="hero-grid-bg"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge animate-slide-up">
+                    <span class="badge-dot"></span>
+                    <span>Available for Internships & Opportunities</span>
+                </div>
+                <h1 class="hero-title animate-slide-up delay-1">
+                    Hi, I'm <span class="gradient-text">Gageesha</span><br>
+                    <span class="gradient-text">Ahangamage</span>
+                </h1>
+                <div class="hero-subtitle animate-slide-up delay-2">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-description animate-slide-up delay-3">
+                    I'm a Computer Science undergraduate focused on full-stack development, building scalable back-end
+                    systems and clean, user-friendly web interfaces for real-world applications.
+                </p>
+
+                <div class="hero-buttons animate-slide-up delay-4">
+                    <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="Pic/Gageesha_Sanuri_CV.pdf" download="Gageesha_Sanuri_CV.pdf" class="btn btn-glass" id="hero-download-cv">
+                        <i class="fas fa-download"></i>
+                        <span>Download CV</span>
+                    </a>
+                </div>
+
+                <div class="hero-social animate-slide-up delay-5">
+                    <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                        class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/gageesha-ahangamage-a05572332" target="_blank"
+                        rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:sanuriahangamage@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual animate-fade-in delay-2">
+                <div class="hero-image-container">
+                    <div class="hero-image-glow"></div>
+                    <div class="hero-image-ring"></div>
+                    <div class="hero-image-ring ring-2"></div>
+                    <img src="Pic/dp.jpg" alt="Gageesha Sanuri" class="hero-profile-img">
+                </div>
+
+                <div class="hero-float-card card-dev">
+                    <div class="float-card-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="float-card-text">
+                        <span class="float-card-title">Full-Stack</span>
+                        <span class="float-card-sub">Developer</span>
+                    </div>
+                </div>
+                <div class="hero-float-card card-student">
+                    <div class="float-card-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="float-card-text">
+                        <span class="float-card-title">CS Student </span>
+                        <span class="float-card-sub">UniWestminster</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Passionate about code,<br>driven by <span
+                        class="gradient-text">curiosity</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image-col reveal-left">
+                    <div class="about-image-wrapper">
+                        <img src="Pic/dp.jpg" alt="Gageesha Sanuri">
+                        <div class="about-experience-badge">
+                            <span class="badge-number" data-count="3">0</span>
+                            <span class="badge-plus">+</span>
+                            <span class="badge-label">Years of<br>Learning</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content-col reveal-right">
+                    <p class="about-description">
+                        I am currently pursuing a degree in <strong>Computer Science</strong> at the University of
+                        Westminster. My academic journey focuses on understanding complex systems and developing
+                        scalable software solutions. I am particularly driven by the challenge of bridging the gap
+                        between design and functionality, aiming to create intuitive, high-performance web applications.
+                    </p>
+                    <p class="about-description">
+                        The tech world is constantly evolving, and I believe in the power of continuous learning. I
+                        dedicate time each week to exploring new frameworks and participating in coding challenges. This
+                        portfolio is a direct reflection of that commitment—demonstrating my ability to program
+                        proficiently and develop responsive websites.
+                    </p>
+
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <i class="fas fa-user"></i>
+                            <div>
+                                <span class="detail-label">Name</span>
+                                <span class="detail-value">Gageesha Ahangamage</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span class="detail-label">Degree</span>
+                                <span class="detail-value">BSc (Hons) Computer Science</span>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span class="detail-label">Email</span>
+                                <span class="detail-value">sanuriahangamage@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-actions">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Let's Talk</span>
+                            <i class="fas fa-comments"></i>
+                        </a>
+                        <a href="Pic/Gageesha_Sanuri_CV.pdf" download="Gageesha_Sanuri_CV.pdf" class="btn btn-outline">
+                            <i class="fas fa-file-pdf"></i>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Toolkit</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Arsenal</span></h2>
+            </div>
+
+            <div class="skills-grid-layout">
+                <div class="skill-category reveal-up">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-pill"><i class="fab fa-java"></i><span>Java</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fab fa-js-square"></i><span>JavaScript</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fab fa-python"></i><span>Python</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fas fa-database"></i><span>SQL</span>
+                            <div class="skill-level" data-level="70"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fab fa-html5"></i><span>HTML5</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fab fa-css3-alt"></i><span>CSS3</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-1">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <h3>Frameworks & Tools</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-pill"><i class="fab fa-react"></i><span>React.js</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fab fa-node-js"></i><span>Node.js</span>
+                            <div class="skill-level" data-level="70"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fab fa-github"></i><span>GitHub</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fas fa-code"></i><span>VS Code & IntelliJ</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fas fa-database"></i><span>MySQL</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="skill-category reveal-up delay-2">
+                    <div class="skill-category-header">
+                        <div class="skill-category-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-pill"><i class="fas fa-tasks"></i><span>Project Management</span>
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fas fa-users"></i><span>Teamwork</span>
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fas fa-lightbulb"></i><span>Critical Thinking</span>
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                        <div class="skill-pill"><i class="fas fa-user-tie"></i><span>Leadership</span>
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-description">Here are some projects I've built during my studies and personal
+                    exploration.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card reveal-up">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <img src="Pic/todo-buddy.jpeg" alt="Todo Buddy" class="project-logo-img"
+                                style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Java</span>
+                            <span class="project-tag">Android</span>
+                            <span class="project-tag">Room DB</span>
+                        </div>
+                        <h3>Todo Buddy</h3>
+                        <p>Todo Buddy is a fully offline Android task management app built with native Java and the Android SDK. It allows users to securely manage to-do lists entirely on their device using SQLite.</p>
+                    </div>
+                </article>
+
+                <article class="project-card reveal-up delay-1">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <img src="Pic/courtconnect.jpg" alt="CourtConnect" class="project-logo-img"
+                                style="object-fit: contain; width: 100%; height: 100%; background: #0f172a; padding: 20px;">
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Flutter</span>
+                            <span class="project-tag">Node.js</span>
+                        </div>
+                        <h3>CourtConnect</h3>
+                        <p>CourtConnect is a sports court booking mobile application built with Flutter and Node.js that
+                            allows players to browse and book courts, find opponents for matches and manage their
+                            sporting activities.</p>
+                    </div>
+                </article>
+
+                <article class="project-card reveal-up delay-1">
+                    <div class="project-image">
+                        <div class="project-image-placeholder placeholder-2">
+                            <img src="Pic/nestify.png" alt="Nestify" class="project-logo-img"
+                                style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">React</span>
+                            <span class="project-tag">Tailwind</span>
+                        </div>
+                        <h3>Nestify</h3>
+                        <p>A React-based single page application for browsing and searching property listings with
+                            multi-criteria filters and a favourites system. Built using reusable components, JSON data
+                            handling, and responsive UI design.</p>
+                    </div>
+                </article>
+
+                <article class="project-card reveal-up delay-2">
+                    <div class="project-image">
+                        <div class="project-image-placeholder placeholder-3">
+                            <img src="Pic/blue-planet-screenshot.png" alt="Blue Planet Life" class="project-logo-img"
+                                style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML5</span>
+                            <span class="project-tag">CSS3</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <h3>Blue Planet Life</h3>
+                        <p>A fully responsive ocean conservation website. I was exclusively responsible for implementing
+                            navigation and styling the core layout using CSS Grid and Flexbox while strictly adhering to
+                            semantic HTML and accessibility standards.</p>
+                    </div>
+                </article>
+
+                <article class="project-card reveal-up delay-1">
+                    <div class="project-image">
+                        <div class="project-image-placeholder placeholder-2">
+                            <img src="Pic/traffic-analysis-chart.png" alt="Traffic Data Analysis"
+                                class="project-logo-img" style="object-fit: cover; width: 100%; height: 100%;">
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                                    class="project-link-btn"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Tkinter</span>
+                        </div>
+                        <h3>Traffic Data Analysis</h3>
+                        <p>A standalone Python app to ingest and analyze raw traffic data with robust input validation.
+                            It features a custom Tkinter GUI that visuals hourly metrics via histograms and
+                            automatically generates comprehensive structured text reports.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects-cta reveal-up">
+                <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-outline">
+                    <i class="fab fa-github"></i>
+                    <span>View All on GitHub</span>
+                    <i class="fas fa-external-link-alt"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal-left">
+                    <div class="timeline-marker"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="far fa-calendar-alt"></i> <span>CURRENT</span></div>
+                        <h3>University of Westminster</h3>
+                        <h4>Bsc (Hons) in Computer Science (IIT, Sri Lanka)</h4>
+                        <p>Key Modules: OOP, Web Design/Dev, Client-Side Dev, Algorithms, Database Systems.</p>
+                        <div class="timeline-tags">
+                            <span>OOP</span>
+                            <span>Web Dev</span>
+                            <span>Algorithms</span>
+                            <span>Databases</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-right">
+                    <div class="timeline-marker"><i class="fas fa-school"></i></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date"><i class="far fa-calendar-alt"></i> <span>2021</span></div>
+                        <h3>H/Tangalle Girls' School</h3>
+                        <h4>GCE Advanced Level (Maths Stream)</h4>
+                        <p>High-school education with a focus on mathematics and analytical skills.</p>
+                        <div class="timeline-tags">
+                            <span>Mathematics</span>
+                            <span>Analytical Skills</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates section" id="certificates">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certifications & <span class="gradient-text">Awards</span></h2>
+            </div>
+
+            <div class="certificates-carousel">
+                <div class="certificates-track" id="certificates-track">
+                    <div class="certificate-card reveal-up">
+                        <div class="certificate-image">
+                            <img src="Pic/CertificateOfCompletion_Programming Foundations Algorithms.pdf.jpg" alt="Programming Foundations: Algorithms"
+                                style="width:100%; height:200px; object-fit: contain; background: #fff;">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Programming Foundations: Algorithms</h3>
+                            <p class="certificate-issuer">LinkedIn Learning</p>
+                        </div>
+                    </div>
+
+                    <div class="certificate-card reveal-up delay-1">
+                        <div class="certificate-image">
+                            <img src="Pic/CertificateOfCompletion_React Essential Training.jpg" alt="React Essential Training"
+                                style="width:100%; height:200px; object-fit: contain; background: #fff;">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>React Essential Training</h3>
+                            <p class="certificate-issuer">LinkedIn Learning</p>
+                        </div>
+                    </div>
+
+                    <div class="certificate-card reveal-up delay-2">
+                        <div class="certificate-image">
+                            <img src="Pic/My Certificate.png" alt="Leadership Development Experience"
+                                style="width:100%; height:200px; object-fit: contain; background: #fff;">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Leadership Development Experience</h3>
+                            <p class="certificate-issuer">AIESEC Global Volunteer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+                <p class="section-description">I'm currently looking for new opportunities and collaborations. Feel free
+                    to send a message!</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-col reveal-left">
+                    <div class="contact-card">
+                        <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Email Me</h4>
+                        <a href="mailto:sanuriahangamage@gmail.com">sanuriahangamage@gmail.com</a>
+                    </div>
+                    <div class="contact-social-row">
+                        <h4>Connect With Me</h4>
+                        <div class="social-links-row">
+                            <a href="https://github.com/Sanuri2002" target="_blank" rel="noopener noreferrer"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/gageesha-ahangamage-a05572332" target="_blank"
+                                rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal-right" id="contact-form" action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Gageesha Sanuri" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="gageesha@example.com" required>
+                            <span class="form-error"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required>
+                        <span class="form-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Let me know about your project..."
+                            required></textarea>
+                        <span class="form-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo"
+                        style="color: white; font-family: 'Great Vibes', cursive; font-size: 1.7rem; font-weight: 400; text-decoration: none; letter-spacing: 1px;">Gageesha
+                        Ahangamage</a>
+                    <p>&copy; 2025 Gageesha Sanuri Yasodara. All rights reserved.</p>
+                </div>
+                <div class="footer-connect">
+                    <div class="social-links-row">
+                        <a href="https://github.com/Sanuri2002" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/gageesha-ahangamage-a05572332" target="_blank"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:sanuriahangamage@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gageesha | BLOG</title>
+    <link rel="icon" type="Pic/logo.jpg" href="Pic/logo.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="main">
+
+        <header>
+            <nav class="navbar">
+                <img src="Pic/logo.jpg" alt="GA Logo" class="logo">
+
+                <ul class="nav-menu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="blog.html" class="active">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="blog-content">
+            <h1 class="highlight-title">💻 Personal Projects & Academic Work</h1>
+
+            <article class="blog-post" id="project-blue-planet">
+                <header>
+                    <h2>Blue Planet Life Website: First-Year Group Project</h2>
+                    <p class="post-meta">
+                        Completed in:
+                        <time datetime="2025-03-01">March 2025</time> | Focus: HTML5, CSS3, JavaScript
+                    </p>
+                </header>
+                <figure>
+                    <img src="Pic/blue-planet-screenshot.png" alt="landing page" class="project-screenshot">
+                    <figcaption>Screenshot of the 'Blue Planet Life' website's landing page.</figcaption>
+                </figure>
+                <p>
+                    This was my group project during the first year of my degree, focusing on core web technologies. We
+                    designed and implemented a fully responsive website aimed at promoting ocean conservation. It was a
+                    crucial learning experience in **team collaboration** and practical application of front-end
+                    development principles.
+                </p>
+                <p>
+                    I was responsible for implementing the navigation and styling the core layout using **CSS Grid and
+                    Flexbox**. The project required strict adherence to semantic HTML and accessibility standards,
+                    providing a solid foundation for the client-side development skills demonstrated in this current
+                    portfolio.
+                </p>
+
+            </article>
+
+            <hr class="post-separator">
+
+            <article class="blog-post" id="project-traffic-analysis">
+                <header>
+                    <h2>Traffic Data Analysis: Building a Python-based Reporting System</h2>
+                    <p class="post-meta">
+                        Developed in:
+                        <time datetime="2024-12-12">December 2024</time> | Focus: Python, Data Processing, GUI (Tkinter)
+                    </p>
+                </header>
+                <figure>
+                    <img src="Pic/traffic-analysis-chart.png"
+                        alt="Data visualization chart from the Traffic Data Analysis system" class="project-screenshot">
+                    <figcaption>Custom-built histogram visualizing hourly traffic frequency at two junctions.
+                    </figcaption>
+                </figure>
+                <p>
+                    This project involved creating a **standalone Python application** to ingest, process, and analyze
+                    raw traffic data. The system features robust **input validation** (DD/MM/YYYY) and is designed to
+                    process data for multiple dates sequentially. The core logic handles detailed analysis, calculating
+                    metrics such as total vehicle counts, two-wheeled vehicle percentages, speeding incidents, and even
+                    the **duration of rain** recorded. This showcases my ability to write **efficient, clean system
+                    logic** and manage diverse dataset requirements.
+                </p>
+                <p>
+                    A key component of this system is the integration of a **Graphical User Interface (GUI)** built
+                    using the **`tkinter`** library. This GUI displays a custom histogram visualizing the hourly traffic
+                    flow for the two main monitored junctions: **Elm Avenue/Rabbit Road** and **Hanley
+                    Highway/Westway**. After analysis, the application generates a comprehensive report on peak hours
+                    and vehicle categories, which is automatically **saved to a text file**. This demonstrates
+                    proficiency in both data processing and fundamental GUI programming.
+                </p>
+
+            </article>
+        </main>
+
+        <aside class="sidebar">
+            <h3 class="sidebar-title">Connect With Me</h3>
+            <div class="icons">
+                <a href="https://www.facebook.com/share/1DYXsDYKCj/" target="_blank" aria-label="Facebook"
+                    title="Facebook">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                </a>
+                <a href="https://www.instagram.com/sanuri_yashodara?igsh=MWJsZWpzYTZiMXoyag==" target="_blank"
+                    aria-label="Instagram" title="Instagram">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                </a>
+                <a href="https://www.linkedin.com/in/sanuri-yasodara-a05572332?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                    target="_blank" aria-label="LinkedIn" title="LinkedIn">
+                    <ion-icon name="logo-linkedin"></ion-icon>
+                </a>
+                <a href="https://github.com/sanuriahangamage" target="_blank" aria-label="GitHub" title="GitHub">
+                    <ion-icon name="logo-github"></ion-icon>
+                </a>
+            </div>
+        </aside>
+
+        <footer>
+            <p>&copy; 2025 Gageesha. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.4.0/dist/ionicons/ionicons.esm.js"></script>
+</body>
+
+</html>
